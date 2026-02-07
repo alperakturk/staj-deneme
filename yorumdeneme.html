@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yorum Kartı Prototipi</title>
+    <style>
+        /* CSS BURADA BAŞLIYOR */
+        body {
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .review-card {
+            background: white;
+            width: 380px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .review-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .user-info {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 15px;
+            object-fit: cover;
+            border: 2px solid #e0e0e0;
+        }
+
+        .user-details h4 {
+            margin: 0;
+            color: #333;
+            font-size: 18px;
+        }
+
+        .stars {
+            color: #ffb400;
+            font-size: 20px;
+            margin-top: 5px;
+        }
+
+        .comment-text {
+            color: #555;
+            line-height: 1.6;
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        .product-img {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 10px;
+        }
+
+        .review-footer {
+            margin-top: 15px;
+            border-top: 1px solid #eee;
+            padding-top: 10px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="review-card">
+        <div class="user-info">
+            <img src="https://i.pravatar.cc/150?u=ahmet" alt="Kullanıcı" class="avatar">
+            <div class="user-details">
+                <h4>Nuray Şentürk</h4>
+                <div class="stars">★★★★★</div>
+            </div>
+        </div>
+        
+        <div class="review-content">
+            <p class="comment-text">
+                Satın aldığım bu mont gerçekten harika. Hem dikiş kalitesi hem de kumaş dokusu çok profesyonel. Tercihimden çok memnunum.
+            </p>
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=400&q=80" alt="Ürün" class="product-img">
+        </div>
+
+        <div class="review-footer">
+            <span>Doğrulanmış Müşteri</span>
+            <span>12 Ocak 2026</span>
+        </div>
+    </div>
+
+</body>
+</html>
